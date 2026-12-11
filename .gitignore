@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+
+# Demo video is delivered separately (YouTube/Loom link in submission)
+demo.mp4
